@@ -18,11 +18,12 @@ PixelPerfect is a clone of 500px - an online network for video game lovers/users
 3. logged in user can follow other users 
 4. logged in and logged out user can see other user's picture 
 
+### User profile page (1 day)
+1. User profile page will have people that the user is following 
+2. picture that the user liked 
 
-### Follow and Message (2 days)
+### Follow (1 day)
 1. Logged in users can follow other users
-2. Logged in users can check who the user is following 
-3. Logged in users can send message to other users
 
 ### Likes and Comments (1 day)
 1. Logged in users can like a picture or a user 
@@ -36,4 +37,8 @@ PixelPerfect is a clone of 500px - an online network for video game lovers/users
 ### Production README (0.5 days)
 
 
+## Bonus
+
+### Message
+1. Logged in users can send message to other users
 
