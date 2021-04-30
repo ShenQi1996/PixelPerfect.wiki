@@ -10,6 +10,29 @@ PixelPerfect is a clone of 500px - an online network for photographers/users to 
 3. create a new page for a user that has been login 
 4. User can not use upload, share, follow, like, and comment on the picture unless the user is login
 5. When a user signs up for an account has a sign-up page
-6. User can search for type of picture
+
   
+### Picture (2 days)
+1. logged in user can upload pictures to their own account 
+2. logged in and logged out user can see Discover page for all type of pictures 
+3. logged in user can follow other users 
+4. logged in and logged out user can see other user's picture 
+
+
+### Follow and Message (2 days)
+1. Logged in users can follow other users
+2. Logged in users can check who the user is following 
+3. Logged in users can send message to other users
+
+### Likes and Comments (2 days)
+1. Logged in users can like a picture or a user 
+2. Logged in users can comment on other user's picture
+3. Logged in users can view all the picture he or she liked 
+
+### Search and B(1 day)
+1. User can search pictures by type or name
+
+### Production README (0.5 days)
+
+
 
