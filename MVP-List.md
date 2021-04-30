@@ -10,20 +10,23 @@ PixelPerfect is a clone of 500px - an online network for video game lovers/users
 3. create a new page for a user that has been login 
 4. User can not use upload, share, follow, like, and comment on the picture unless the user is login
 5. When a user signs up for an account has a sign-up page
+6. demo user login 
 
   
 ### Picture (2 days)
 1. logged in user can upload pictures to their own account 
 2. logged in and logged out user can see Discover page for all type of pictures 
-3. logged in user can follow other users 
 4. logged in and logged out user can see other user's picture 
 
 ### User profile page (1 day)
 1. User profile page will have people that the user is following 
 2. picture that the user liked 
+3. all the picture that the user has uploaded 
 
 ### Follow (1 day)
 1. Logged in users can follow other users
+2. The user will be able to see how many followers he or she got
+3. Who the user has been following and the number of people the user is following 
 
 ### Likes and Comments (1 day)
 1. Logged in users can like a picture or a user 
