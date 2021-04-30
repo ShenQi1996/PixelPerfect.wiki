@@ -1,6 +1,6 @@
 # MVP List
 
-PixelPerfect is a clone of 500px - an online network for photographers/users to upload, view, share, follow, like and add comments to other photographers/users' pictures.
+PixelPerfect is a clone of 500px - an online network for video game lovers/users to upload, view, share, follow, like and add comments to other video game lovers/users' fan art and pictures.
 
 ### Hosting on Heroku (0.5 days)
 
@@ -24,13 +24,14 @@ PixelPerfect is a clone of 500px - an online network for photographers/users to 
 2. Logged in users can check who the user is following 
 3. Logged in users can send message to other users
 
-### Likes and Comments (2 days)
+### Likes and Comments (1 day)
 1. Logged in users can like a picture or a user 
 2. Logged in users can comment on other user's picture
 3. Logged in users can view all the picture he or she liked 
 
-### Search (1 day)
+### Search (2 day)
 1. User can search pictures by type or name
+2. picture will show up under the search bar 
 
 ### Production README (0.5 days)
 
