@@ -29,7 +29,7 @@ PixelPerfect is a clone of 500px - an online network for photographers/users to 
 2. Logged in users can comment on other user's picture
 3. Logged in users can view all the picture he or she liked 
 
-### Search and B(1 day)
+### Search (1 day)
 1. User can search pictures by type or name
 
 ### Production README (0.5 days)
