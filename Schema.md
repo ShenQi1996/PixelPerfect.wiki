@@ -13,7 +13,7 @@
 | `updated_at`      | datetime       | not null                  |
 * index on `email, unique: true`
 
-## `picture Table`
+## `pictures Table`
 | **Column name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -40,9 +40,7 @@
 * foreign key are `follower_id, followee_id`
 * index on `follower_id, followee_id` relationship and unique 
 
-
-
-## `gallerie Table`
+## `galleries Table`
 | **Column name** | **Data Type** | **Details**              |
 |-----------------|---------------|--------------------------|
 | `id`            | integer       | not null, primary key    |
@@ -55,4 +53,14 @@
 * foreign key is `owner_id`
 * index on `owner_id`
 
-
+## `likes Table`
+| **Column name** | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `liker_id`      | integer       | not null, indexed, foreign key |
+| `likeable_id`   | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+* index on `liker_id, likee_id` relationship and unique 
+* foreign key is `liker_id as user`
+* foreign key is `likeable_id as picture`
