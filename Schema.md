@@ -1,7 +1,7 @@
 # Postgres Database Schema
 ***
 
-## `Users' Table`
+## `Users Table`
 | **Column name**   | **Data Type**  | **Details**               |
 |-------------------|----------------|---------------------------|
 | `id`              | integer        | not null, primary key     |
@@ -13,7 +13,7 @@
 | `updated_at`      | datetime       | not null                  |
 * index on `email, unique: true`
 
-## `picture' Table`
+## `picture Table`
 | **Column name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
@@ -22,6 +22,10 @@
 | `description`   | text          |                                |
 | `keywords`      | string        | not null                       |
 | `user_id`       | integer       | not null, indexed, foreign key |
-| `galleries_id`  | integer       | indexed, foreign key           |
+| `gallerie_id`  | integer       | indexed, foreign key           |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+* index on `user_id, gallerle_id`
+* foreign key are `user_id, gallerle_id`
+* keywords are tags that we use to search
+
