@@ -57,12 +57,33 @@
                  followerId: 1,
                  followeeId: 2,
                 },
-             }
+             },
+   galleries:{
+              1:{
+                id: 1,
+                title: "my first gallerie",
+                description: "This gallerie is for my school",
+                privateOrPublic: true,
+                owerId: 5,
+                },  
+              5:{
+                id: 5,
+                title: "my gallerie",
+                description: "This gallerie",
+                privateOrPublic: true,
+                owerId: 1,
+                },  
+             },
+          },
+       ui:{
+           modal: "signin/ signip"
+          },
+  session:{
+           currentUserId: 5
+          },
+   errors:{
+           login: ["something went worng"],
+           upload: ["upload fail. Something went worng please try again"]
           }
-
-
-
-
-
 }
 ```
