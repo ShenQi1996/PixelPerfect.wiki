@@ -24,11 +24,9 @@
 | `title`         | string        |                                |
 | `description`   | text          |                                |
 | `user_id`       | integer       | not null, indexed, foreign key |
-| `gallerie_id`   | integer       | indexed, foreign key           |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
-* index on `user_id, gallerie_id`
-* foreign key are `user_id, gallerie_id`
+
 
 ## `follows Table`
 | **Column name** | **Data Type** | **Details**                    |
@@ -65,3 +63,16 @@
 * index on `liker_id, likee_id` relationship and unique 
 * foreign key is `liker_id as user`
 * foreign key is `likeable_id as picture`
+
+## `galleries & pictures Joints Table`
+| **Column name** | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `picture_id`    | integer       | not null, indexed, foreign key |
+| `galleries_id`   |  integer     | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+* This is a joints table for pictures and galleries.    a picture can be in many galleries. 
+* index on `picture_id, galleries_id   ` relationship and unique 
+* foreign key is `picture_id as picture`
+* foreign key is `galleries_id as galleries`
