@@ -7,4 +7,4 @@ Design Docs
 
 [Schema](https://github.com/ShenQi1996/PixelPerfect/wiki/Schema)
 
-[sample-state](https://github.com/ShenQi1996/PixelPerfect/wiki/sample-state)
+[Sample-state](https://github.com/ShenQi1996/PixelPerfect/wiki/sample-state)
