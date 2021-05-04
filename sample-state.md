@@ -7,21 +7,57 @@
                  email: "test@gmail.com",
                  firstname: "Jam",
                  lastname: "Chi",
-                 username: "pixeluser1"
-                 aboutMe: "I am a person"
-                 profilepic: "test/trying.png"
+                 username: "pixeluser1",
+                 aboutMe: "I am a person",
+                 profilepic: "test/trying.png",
                  },
-              2: {
+              5: {
                  id: 5,
                  email: "test232@gmail.com",
                  firstname: "Sam",
                  lastname: "Che",
-                 username: "pixeluser3"
-                 aboutMe: "I am a person or not"
-                 profilepic: "test/trying2.png"
+                 username: "pixeluser3",
+                 aboutMe: "I am a person or not",
+                 profilepic: "test/trying2.png",
                  },
              },
-             pictures
+    pictures:{
+               1:{
+                 id: 1,
+                 title: "sunny day",
+                 description: "I love this picture",
+                 user_id: 5,
+                 pictureUrl: "something/shoenmt/test2.png"
+                 likes: 15, // number of user liked this picture
+                 photoPrivacy: true, // this picture is public
+                 },  
+               2:{
+                 id: 2,
+                 title: "rainne day",
+                 description: "I have no idea what i am do with this picture",
+                 user_id: 1,
+                 pictureUrl: "something/test3.png"
+                 likes: 20, // number of user liked this picture
+                 photoPrivacy: false,  // this picture is private 
+                 },  
+              },
+     follows:{
+              5:{
+                 id: 5,
+                 followerId: 12,
+                 followeeId: 5,
+                },
+              6:{
+                 id: 6,
+                 followerId: 2,
+                 followeeId: 8,
+                },
+              3:{
+                 id: 3,
+                 followerId: 1,
+                 followeeId: 2,
+                },
+             }
           }
 
 
