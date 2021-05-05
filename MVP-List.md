@@ -28,10 +28,9 @@ PixelPerfect is a clone of 500px - an online network for video game lovers/users
 2. The user will be able to see how many followers he or she got
 3. Who the user has been following and the number of people the user is following 
 
-### Likes and Comments (1 day)
+### Likes (1 day)
 1. Logged in users can like a picture or a user 
-2. Logged in users can comment on other user's picture
-3. Logged in users can view all the picture he or she liked 
+2. Logged in users can view all the picture he or she liked 
 
 ### Search (2 day)
 1. User can search pictures by type or name
