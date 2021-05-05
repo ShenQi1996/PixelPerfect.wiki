@@ -34,6 +34,7 @@
                  pictureUrl: "something/shoenmt/test2.png",
                  likes: 15, // number of user liked this picture,
                  photoPrivacy: true, // this picture is public,
+                 comments: "I love your picture", 
                  },  
                2:{
                  id: 2,
@@ -43,6 +44,7 @@
                  pictureUrl: "something/test3.png",
                  likes: 20, // number of user liked this picture
                  photoPrivacy: false,  // this picture is private 
+                 comments: "I dont like your picture", 
                  },  
               },
 
