@@ -1,6 +1,6 @@
 # MVP List
 
-PixelPerfect is a clone of 500px - an online network for video game lovers/users to upload, view, share, follow, like and add comments to other video game lovers/users' fan art and pictures.
+PixelPerfect is a clone of 500px - an online network for video game lovers/users to upload, view, share, follow, and like other video game lovers/users' fan art and pictures.
 
 ### Hosting on Heroku (0.5 days)
 
