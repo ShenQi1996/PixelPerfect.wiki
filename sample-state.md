@@ -84,10 +84,6 @@
              },
           },
 
-       ui:{
-           modal: "signin/ signip"
-          },
-
   session:{
            currentUserId: 5
           },
