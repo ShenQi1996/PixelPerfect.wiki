@@ -57,7 +57,7 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `liker_id`      | integer       | not null, indexed, foreign key |
-| `liked_photo_id | integer       | not null, indexed, foreign key |
+| `liked_photo_id` | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 * index on `liker_id, likee_id` relationship and unique 
