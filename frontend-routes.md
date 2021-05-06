@@ -8,19 +8,19 @@
    * `sign up form`
 
 ### login 
-* `users/user_id`
+* `/users/user_id`
    * `Profilepage`
-   * `upload page`
-   * `create galleries page`
+   * `create galleries`
    * `user's galleries`
    * `user's pictures`
-   * `user's following page / discover page`
-
+   * `user's discover`
+   * `user's likes pictures`
 
 ### Either
 *  `/popular`
    * `pictures that are popular`
-*  `galleries`
+*  `/galleries`
    * `galleries that are popular`
-*  `newest uploads`
+*  `/newest_uploads`
    *  `pictures that are newest`
+
