@@ -33,7 +33,8 @@
                  userId: 5,
                  pictureUrl: "something/shoenmt/test2.png",
                  likes: 15, // number of user liked this picture,
-                 photoPrivacy: true, // this picture is public,
+                 public: true, // this picture is public,
+                 galleryId: 1,
                  },  
                2:{
                  id: 2,
@@ -42,7 +43,7 @@
                  userId: 1,
                  pictureUrl: "something/test3.png",
                  likes: 20, // number of user liked this picture
-                 photoPrivacy: false,  // this picture is private 
+                 public: false,  // this picture is private 
                  },  
               },
 
