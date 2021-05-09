@@ -28,7 +28,7 @@
 ### `follower`
 ***
 
- *`POST /api/users/:user_id/follows` - follow a user
+ * `POST /api/users/:user_id/follows` - follow a user
  * `DELETE /api/follow/:id` - unfollow a user
 
 ### `galleries`
