@@ -23,4 +23,5 @@
    * `galleries that are popular`
 *  `/newest_uploads`
    *  `pictures that are newest`
-
+*  `/user/user_id`
+   *  `other user profile page`
