@@ -6,12 +6,9 @@
 |-------------------|----------------|---------------------------|
 | `id`              | integer        | not null, primary key     |
 | `email`           | string         | not null, indexed, unique |
-| `firstname`       | string         | not null                  |
-| `lastname`        | string         | not null                  |
 | `username `       | string         | not null                  |
 | `password_digest` | string         | not null                  |
 | `session_token`   | string         | not null                  |
-| `about_me`        | string         |                           |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 * index on `email, unique: true`
